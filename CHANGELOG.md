@@ -7,7 +7,7 @@
 
 ### Changed
 
-- Updated to Gradle 9.8.2
+- Updated to Gradle 9.9.3
 - Updated to AGP 9.5.0
 - Updated to Kotlin 2.5.0-Beta2
 - Updated to Kotlin Wrappers 2026.11.0
