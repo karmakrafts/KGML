@@ -1,5 +1,7 @@
 ## [Unreleased]
 
+## [1.6.0]
+
 ### Added
 
 - `kgml-serialization` module for optional KGML `kotlinx.serialization` serializer
