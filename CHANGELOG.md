@@ -10,7 +10,7 @@
 - Updated to Gradle 9.9.3
 - Updated to AGP 9.5.3
 - Updated to Kotlin 2.5.0
-- Updated to Kotlin Wrappers 2026.11.4
+- Updated to Kotlin Wrappers 2026.11.5
 - Updated to kotlinx.serialization 1.13.0
 - Updated to kotlinx.io 0.9.3
 - Updated to kotlinx.benchmark 0.6.0-RC2
