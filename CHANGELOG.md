@@ -9,14 +9,14 @@
 
 - Updated to Gradle 9.9.3
 - Updated to AGP 9.5.3
-- Updated to Kotlin 2.5.0-RC2
+- Updated to Kotlin 2.5.0
 - Updated to Kotlin Wrappers 2026.11.4
 - Updated to kotlinx.serialization 1.13.0
 - Updated to kotlinx.io 0.9.3
 - Updated to kotlinx.benchmark 0.6.0-RC2
 - Updated to Dokka 2.3.0
-- Updated to Karma Conventions 1.23.0.329-SNAPSHOT
-- Updated to Karbide 1.14.0.130-SNAPSHOT
+- Updated to Karma Conventions 1.23.0
+- Updated to Karbide 1.14.0
 
 ## [1.5.0]
 
